@@ -1,32 +1,232 @@
 {
-  "HEXE - IL REGNO DELLE STREGHE": {
+  "NOVEMBER 1963": {
+    "Giovedì": [
+      "21:10"
+    ],
+    "Venerdì": [
+      "17:00"
+    ],
+    "Sabato": [
+      "17:10"
+    ],
+    "Domenica": [
+      "17:10"
+    ],
+    "Lunedì": [
+      "17:00"
+    ],
+    "Martedì": [
+      "14:45"
+    ],
     "Mercoledì": [
-      "18:00"
+      "18:25"
     ]
   },
-  "LA NOTTE DELLE FRAGOLE": {
+  "SHREK - 25ESIMO ANNIVERSARIO": {
+    "Giovedì": [
+      "18:30"
+    ],
+    "Venerdì": [
+      "17:20"
+    ],
+    "Sabato": [
+      "14:50"
+    ],
+    "Domenica": [
+      "14:50"
+    ],
+    "Lunedì": [
+      "17:20"
+    ],
+    "Martedì": [
+      "14:50"
+    ],
     "Mercoledì": [
       "18:30"
     ]
   },
-  "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI": {
+  "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY": {
+    "Giovedì": [
+      "20:45"
+    ],
+    "Venerdì": [
+      "21:50"
+    ],
+    "Sabato": [
+      "21:50"
+    ],
+    "Domenica": [
+      "21:50"
+    ],
+    "Lunedì": [
+      "21:50"
+    ],
+    "Martedì": [
+      "19:45"
+    ],
+    "Mercoledì": [
+      "20:45"
+    ]
+  },
+  "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M.14": {
+    "Giovedì": [
+      "21:15"
+    ],
+    "Venerdì": [
+      "19:35"
+    ],
+    "Sabato": [
+      "19:35"
+    ],
+    "Domenica": [
+      "19:35"
+    ],
+    "Lunedì": [
+      "19:35"
+    ],
+    "Martedì": [
+      "17:10"
+    ],
     "Mercoledì": [
       "21:15"
     ]
   },
+  "BUDDY [2026]": {
+    "Giovedì": [
+      "21:20"
+    ],
+    "Venerdì": [
+      "22:15"
+    ],
+    "Sabato": [
+      "22:15"
+    ],
+    "Domenica": [
+      "22:15"
+    ],
+    "Lunedì": [
+      "22:15"
+    ],
+    "Martedì": [
+      "20:05"
+    ],
+    "Mercoledì": [
+      "21:20"
+    ]
+  },
+  "HEXE - IL REGNO DELLE STREGHE": {
+    "Giovedì": [
+      "18:30"
+    ],
+    "Venerdì": [
+      "17:10"
+    ],
+    "Sabato": [
+      "14:45"
+    ],
+    "Domenica": [
+      "14:45"
+    ],
+    "Lunedì": [
+      "17:10"
+    ],
+    "Martedì": [
+      "14:45"
+    ],
+    "Mercoledì": [
+      "18:30"
+    ]
+  },
+  "LA NOTTE DELLE FRAGOLE": {
+    "Giovedì": [
+      "18:30"
+    ],
+    "Venerdì": [
+      "20:00"
+    ],
+    "Sabato": [
+      "15:00"
+    ],
+    "Domenica": [
+      "15:00"
+    ],
+    "Lunedì": [
+      "20:00"
+    ],
+    "Martedì": [
+      "15:20"
+    ],
+    "Mercoledì": [
+      "18:30"
+    ]
+  },
   "TI PRESENTO I FOTTER": {
+    "Giovedì": [
+      "18:20"
+    ],
+    "Venerdì": [
+      "17:00"
+    ],
+    "Sabato": [
+      "14:35"
+    ],
+    "Domenica": [
+      "14:35"
+    ],
+    "Lunedì": [
+      "17:00"
+    ],
+    "Martedì": [
+      "17:15"
+    ],
     "Mercoledì": [
       "18:20"
     ]
   },
   "HUNGER GAMES -  L'ALBA SULLA MIETITURA": {
+    "Giovedì": [
+      "17:45"
+    ],
+    "Venerdì": [
+      "18:00"
+    ],
+    "Sabato": [
+      "14:45"
+    ],
+    "Domenica": [
+      "14:45"
+    ],
+    "Lunedì": [
+      "18:00"
+    ],
+    "Martedì": [
+      "14:45"
+    ],
     "Mercoledì": [
       "17:45"
     ]
   },
   "SCROOGE E GLI SPIRITI DEL NATALE": {
+    "Giovedì": [
+      "18:30"
+    ],
+    "Venerdì": [
+      "17:00"
+    ],
+    "Sabato": [
+      "14:30"
+    ],
+    "Domenica": [
+      "14:30"
+    ],
+    "Lunedì": [
+      "17:00"
+    ],
+    "Martedì": [
+      "14:40"
+    ],
     "Mercoledì": [
-      "18:25"
+      "21:10"
     ]
   }
 }
